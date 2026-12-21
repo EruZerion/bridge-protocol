@@ -42,6 +42,12 @@ Content-Type: application/json
 { "command": "hunt", "sender": "62812...", "args": ["daora"] }
 ```
 
+## 📸 Preview
+
+![Preview Bridge Protocol](docs/preview-bridge-protocol.png)
+
+<sub>Ringkasan struktur & contoh dari README.</sub>
+
 ## Roadmap
 
 - [ ] Tulis kontrak API v1
