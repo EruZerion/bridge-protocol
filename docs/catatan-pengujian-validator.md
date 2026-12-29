@@ -36,6 +36,8 @@ Diambil langsung dari aturan `validate()`:
 
 ```php
 <?php
+require __DIR__ . '/../src/PayloadValidator.php';
+
 $v = new PayloadValidator();
 
 assert($v->validate(['command' => 'hunt', 'sender' => '62812']) === true);
